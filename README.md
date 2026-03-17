@@ -1,11 +1,19 @@
-# PaymentSystem
-Concepts Covered
-Concept	Where
-Interface declaration	Payment.java
-Interface implementation	UPIPayment.java, CardPayment.java
-Polymorphism	PaymentSystem.java — both stored as Payment type
-ArrayList	transactionIds in PaymentSystem.java
-Project Structure
+# Interface-Based Payment System
+
+Demonstrates **interfaces** and **polymorphism** in Java through a simple payment processing system.
+
+## Concepts Covered
+
+| Concept | Where |
+|---|---|
+| Interface declaration | `Payment.java` |
+| Interface implementation | `UPIPayment.java`, `CardPayment.java` |
+| Polymorphism | `PaymentSystem.java` — both stored as `Payment` type |
+| ArrayList | `transactionIds` in `PaymentSystem.java` |
+
+## Project Structure
+
+```
 PaymentSystem/
 ├── src/
 │   ├── Payment.java         # Interface
@@ -13,13 +21,21 @@ PaymentSystem/
 │   ├── CardPayment.java     # Card implementation
 │   └── PaymentSystem.java   # Driver / main class
 └── README.md
-How to Run
+```
+
+## How to Run
+
+```bash
 # Compile all files from the src/ directory
 javac src/*.java -d out/
 
 # Run the main class
 java -cp out PaymentSystem
-Expected Output
+```
+
+## Expected Output
+
+```
 ===== Payment System =====
 
 --- UPI Payment ---
@@ -35,5 +51,8 @@ Transaction ID: CARD-<timestamp>
 2. CARD-<timestamp>
 
 Total transactions: 2
-Key Takeaway
-Both UPIPayment and CardPayment are stored as Payment references — this is runtime polymorphism. The correct payAmount() implementation is called based on the actual object type, not the reference type.
+```
+
+## Key Takeaway
+
+Both `UPIPayment` and `CardPayment` are stored as `Payment` references — this is **runtime polymorphism**. The correct `payAmount()` implementation is called based on the actual object type, not the reference type.
